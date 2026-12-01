@@ -1,0 +1,20 @@
+{
+  "name": "@k9o-ext/google-cloud-storage-bridge",
+  "version": "1.0.3",
+  "description": "Google Cloud Storage data bridge for K9O Extensions: declares Google Cloud Storage source and sink analytics surfaces, bound at install time",
+  "type": "module",
+  "main": "src/main.ts",
+  "types": "src/main.ts",
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "build:static": "rm -rf static"
+  },
+  "dependencies": {
+    "@k9o/extension-manifest": "^1.7.0"
+  },
+  "devDependencies": {
+    "bun-types": "^1.1.0",
+    "typescript": "^5.6.0"
+  }
+}
